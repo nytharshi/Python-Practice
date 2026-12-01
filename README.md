@@ -2,7 +2,7 @@
 
 A website where I can save my Python code and run it whenever I want.
 
-[Python-Practice Website]([https://python-practice-git-main-nytharshit.vercel.app/])
+[Python-Practice Website](https://python-practice-git-main-nytharshit.vercel.app/)
 
 <img width="800" height="396" alt="Python-Practice website" src="https://github.com/user-attachments/assets/115450cd-6fc5-401d-afe6-df62f53cdac8" />
 
