@@ -1,0 +1,11 @@
+x=(1,2,3,43,54,3)
+#Accessing elements
+print(x[3])
+print(43in x)
+print(x[2:5])
+print(x.count(3))
+print(x.index(54))
+print(sorted(x))
+print(min(x))
+print(max(x))
+print(sum(x))
